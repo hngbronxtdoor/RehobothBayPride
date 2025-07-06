@@ -1,0 +1,72 @@
+{
+  "passTypeIdentifier": "pass.rehoboth-bay-25",
+  "teamIdentifier": "XYRMZSGC7F",
+  "organizationName": "Rehoboth Bay Pride",
+  "description": "Rehoboth Bay Pride 2025 Pass",
+  "serialNumber": "RBP2025-001",
+  "foregroundColor": "rgb(255, 255, 255)",
+  "backgroundColor": "rgb(118, 40, 202)",
+  "labelColor": "rgb(255, 255, 255)",
+  "logoText": "Rehoboth Bay Pride",
+  "formatVersion": 1,
+  
+  "eventTicket": {
+    "primaryFields": [
+      {
+        "key": "event",
+        "label": "EVENT",
+        "value": "REHOBOTH BAY PRIDE 2025"
+      }
+    ],
+    "secondaryFields": [
+      {
+        "key": "dates",
+        "label": "DATE",
+        "value": "August 24, 2025"
+      },
+      {
+        "key": "location",
+        "label": "LOCATION", 
+        "value": "Rehoboth Beach, DE"
+      }
+    ],
+    "auxiliaryFields": [
+      {
+        "key": "holder",
+        "label": "PASS HOLDER",
+        "value": "Guest"
+      }
+    ],
+    "backFields": [
+      {
+        "key": "terms",
+        "label": "Terms & Conditions",
+        "value": "This pass grants access to all Rehoboth Bay Pride 2025 events. Pass is non-transferable. Must be 21+ for certain events."
+      },
+      {
+        "key": "website",
+        "label": "Website",
+        "value": "https://rehobothbaypride.com"
+      },
+      {
+        "key": "contact",
+        "label": "Contact",
+        "value": "info@rehobothbaypride.com"
+      }
+    ],
+    "headerFields": [],
+    "barcode": {
+      "format": "PKBarcodeFormatQR",
+      "message": "RBP2025-GUEST-001",
+      "messageEncoding": "iso-8859-1"
+    }
+  },
+  
+  "locations": [
+    {
+      "latitude": 38.721226,
+      "longitude": -75.076179,
+      "relevantText": "Welcome to Rehoboth Bay Pride!"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+# Netlify Headers Configuration
+
+# Serve Apple Wallet passes with correct MIME type
+/passes/*.pkpass
+  Content-Type: application/vnd.apple.pkpass
+  Cache-Control: no-cache
+  
+# Security headers for all pages
+/*
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer-when-downgrade

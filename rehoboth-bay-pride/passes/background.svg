@@ -1,0 +1,36 @@
+<svg width="360" height="440" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-gradient-pass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea" />
+      <stop offset="100%" style="stop-color:#764ba2" />
+    </linearGradient>
+    <pattern id="wave-pattern" x="0" y="0" width="360" height="80" patternUnits="userSpaceOnUse">
+      <path d="M 0 40 Q 90 0 180 40 T 360 40 L 360 80 L 0 80 Z" fill="rgba(255,255,255,0.1)"/>
+    </pattern>
+  </defs>
+  
+  <!-- Background gradient -->
+  <rect width="360" height="440" fill="url(#bg-gradient-pass)"/>
+  
+  <!-- Wave patterns -->
+  <rect x="0" y="0" width="360" height="440" fill="url(#wave-pattern)"/>
+  <rect x="0" y="80" width="360" height="440" fill="url(#wave-pattern)"/>
+  <rect x="0" y="160" width="360" height="440" fill="url(#wave-pattern)"/>
+  <rect x="0" y="240" width="360" height="440" fill="url(#wave-pattern)"/>
+  <rect x="0" y="320" width="360" height="440" fill="url(#wave-pattern)"/>
+  
+  <!-- Rainbow stripe at bottom -->
+  <rect x="0" y="400" width="360" height="40" fill="#e40303" opacity="0.7"/>
+  <rect x="60" y="400" width="60" height="40" fill="#ff8c00" opacity="0.7"/>
+  <rect x="120" y="400" width="60" height="40" fill="#ffed00" opacity="0.7"/>
+  <rect x="180" y="400" width="60" height="40" fill="#008026" opacity="0.7"/>
+  <rect x="240" y="400" width="60" height="40" fill="#24408e" opacity="0.7"/>
+  <rect x="300" y="400" width="60" height="40" fill="#732982" opacity="0.7"/>
+  
+  <!-- Decorative elements -->
+  <circle cx="320" cy="40" r="30" fill="rgba(255,255,255,0.1)"/>
+  <circle cx="40" cy="380" r="25" fill="rgba(255,215,0,0.2)"/>
+  
+  <!-- Event details watermark -->
+  <text x="180" y="220" font-family="Arial, sans-serif" font-size="48" font-weight="bold" text-anchor="middle" fill="rgba(255,255,255,0.1)" transform="rotate(-45 180 220)">PRIDE 2025</text>
+</svg>

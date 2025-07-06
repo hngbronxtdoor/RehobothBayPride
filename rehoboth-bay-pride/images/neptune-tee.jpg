@@ -1,0 +1,11 @@
+<svg width="400" height="400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="400" fill="#f5f5f5"/>
+  <path d="M 100 80 L 100 250 Q 100 280 130 280 L 270 280 Q 300 280 300 250 L 300 80 Q 300 50 270 50 L 130 50 Q 100 50 100 80" fill="#000" stroke="none"/>
+  <path d="M 100 80 Q 100 100 120 100 L 150 100 L 150 50" fill="#000" stroke="none"/>
+  <path d="M 250 100 L 280 100 Q 300 100 300 80 L 300 50 L 250 50" fill="#000" stroke="none"/>
+  <text x="200" y="150" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#FFD700">NEPTUNE</text>
+  <text x="200" y="180" font-family="Arial, sans-serif" font-size="20" text-anchor="middle" fill="#00CED1">PRIDE</text>
+  <text x="200" y="210" font-family="Arial, sans-serif" font-size="36" text-anchor="middle" fill="#FF0080">2025</text>
+  <text x="200" y="340" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#333">PRIDE TEE</text>
+  <text x="200" y="370" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#666">Classic Black</text>
+</svg>

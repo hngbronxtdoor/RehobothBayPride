@@ -1,0 +1,15 @@
+<svg width="320" height="100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="rainbow-logo" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#e40303" />
+      <stop offset="16.66%" style="stop-color:#ff8c00" />
+      <stop offset="33.33%" style="stop-color:#ffed00" />
+      <stop offset="50%" style="stop-color:#008026" />
+      <stop offset="66.66%" style="stop-color:#24408e" />
+      <stop offset="83.33%" style="stop-color:#732982" />
+    </linearGradient>
+  </defs>
+  <text x="160" y="40" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="url(#rainbow-logo)">REHOBOTH BAY</text>
+  <text x="160" y="70" font-family="Arial, sans-serif" font-size="32" font-weight="bold" text-anchor="middle" fill="#7928CA">PRIDE 2025</text>
+  <rect x="20" y="85" width="280" height="4" fill="url(#rainbow-logo)" rx="2"/>
+</svg>

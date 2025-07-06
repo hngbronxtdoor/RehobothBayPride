@@ -1,0 +1,12 @@
+<svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="400" fill="#E6E6FA"/>
+  <g transform="translate(300, 200)">
+    <circle cx="-80" cy="-40" r="60" fill="#FF69B4" opacity="0.7"/>
+    <circle cx="0" cy="-40" r="60" fill="#87CEEB" opacity="0.7"/>
+    <circle cx="80" cy="-40" r="60" fill="#98FB98" opacity="0.7"/>
+    <circle cx="-40" cy="20" r="60" fill="#FFB6C1" opacity="0.7"/>
+    <circle cx="40" cy="20" r="60" fill="#DDA0DD" opacity="0.7"/>
+  </g>
+  <text x="300" y="320" font-family="Arial, sans-serif" font-size="36" font-weight="bold" text-anchor="middle" fill="#7928CA">COMMUNITY</text>
+  <text x="300" y="360" font-family="Arial, sans-serif" font-size="20" text-anchor="middle" fill="#666">Gallery Image 3</text>
+</svg>
