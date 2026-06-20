@@ -4,7 +4,7 @@
 For link previews, the site auto-shares `../images/og-image.jpg` (1200×630).
 
 Event facts used below:
-- **8th Annual Rehoboth Bay Pride & Rainbow Raft Up**
+- **9th Annual Rehoboth Bay Pride & Rainbow Raft Up**
 - **Sunday, August 30, 2026 · 11 AM – 4 PM**
 - Sandbar off **Massey's Landing**, Rehoboth Beach, DE
 - Contests: Best Boat Decorations · Most Creative Flotation Device (prizes @ 3 PM)
@@ -15,7 +15,7 @@ Event facts used below:
 
 ## Instagram / Facebook (main announcement)
 
-🌈🛟 IT'S OFFICIAL — the **8th Annual Rehoboth Bay Pride & Rainbow Raft Up** sets sail!
+🌈🛟 IT'S OFFICIAL — the **9th Annual Rehoboth Bay Pride & Rainbow Raft Up** sets sail!
 
 📅 **Sunday, August 30, 2026**
 ⏰ **11 AM – 4 PM**
@@ -37,13 +37,13 @@ Boaters — arrive early so we can "take the beach"! Limited pontoon rentals ava
 
 ## X / Twitter (short)
 
-🌈🛟 8th Annual Rehoboth Bay Pride & Rainbow Raft Up — Sunday, Aug 30, 2026, 11AM–4PM on the sandbar off Massey's Landing. Round up your friends with boats! 🏳️‍🌈 Free digital pass + merch → rehobothbaypride.com #RehobothBayPride #Pride2026
+🌈🛟 9th Annual Rehoboth Bay Pride & Rainbow Raft Up — Sunday, Aug 30, 2026, 11AM–4PM on the sandbar off Massey's Landing. Round up your friends with boats! 🏳️‍🌈 Free digital pass + merch → rehobothbaypride.com #RehobothBayPride #Pride2026
 
 ---
 
 ## Instagram Story / short caption
 
-Save the date! 🌈 8th Annual #RehobothBayPride
+Save the date! 🌈 9th Annual #RehobothBayPride
 Sun · Aug 30, 2026 · 11–4 · Massey's Landing
 Round up your friends with boats! 🛟🦄 Link in bio.
 
@@ -51,7 +51,7 @@ Round up your friends with boats! 🛟🦄 Link in bio.
 
 ## Suggested image alt text (for accessibility)
 
-"Colorful retro cartoon graphic for the 8th Annual Rehoboth Bay Pride & Rainbow Raft Up — a blue-bearded merman Neptune and two friends on a unicorn pool float surrounded by rainbow flags, boats, and mermaids on the bay. Sunday, August 30, 2026, 11 AM–4 PM, Rehoboth Beach, DE."
+"Colorful retro cartoon graphic for the 9th Annual Rehoboth Bay Pride & Rainbow Raft Up — a blue-bearded merman Neptune and two friends on a unicorn pool float surrounded by rainbow flags, boats, and mermaids on the bay. Sunday, August 30, 2026, 11 AM–4 PM, Rehoboth Beach, DE."
 
 ---
 

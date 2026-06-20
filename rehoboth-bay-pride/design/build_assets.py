@@ -15,10 +15,10 @@ import qrcode
 from PIL import Image, ImageDraw, ImageFont
 
 # ---------------------------------------------------------------------------
-# CONFIG -- edit here, then re-run. (e.g. flip ANNUAL "8th" -> "9th".)
+# CONFIG -- edit here, then re-run. (anniversary number, year, date, etc.)
 # ---------------------------------------------------------------------------
 CONFIG = {
-    "annual": "8th",
+    "annual": "9th",
     "name_line1": "REHOBOTH BAY",
     "name_line2": "PRIDE",
     "subtitle": "& RAINBOW RAFT UP",

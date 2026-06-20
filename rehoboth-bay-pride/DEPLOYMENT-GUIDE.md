@@ -1,7 +1,7 @@
 # Deployment Guide - Apple Wallet Pass Integration
 
 > **2026 update:** The pass content (`passes/pass.json`) and an `rehoboth-pride-2026-unsigned.pkpass`
-> are already updated for the 8th Annual event (Sunday, August 30, 2026). The unsigned file works on the
+> are already updated for the 9th Annual event (Sunday, August 30, 2026). The unsigned file works on the
 > iOS Simulator but **will not install on real iPhones** — you must produce a signed
 > `rehoboth-pride-2026.pkpass` with your Pass Type ID certificate before going live (see Step 1).
 > The website's "Add to Apple Wallet" button links to `/passes/rehoboth-pride-2026.pkpass`, so deploy the

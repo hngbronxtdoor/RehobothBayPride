@@ -19,8 +19,8 @@ pip install pillow qrcode
 python3 build_assets.py
 ```
 
-> **Anniversary note:** `CONFIG["annual"]` is set to `"8th"` per the 2026 request. Last year's (2025)
-> poster was also branded "8th Annual" — if 2025 was truly the 8th, change this to `"9th"` and re-run.
+> **Anniversary note:** `CONFIG["annual"]` is set to `"9th"` for 2026 (2025 was the 8th Annual).
+> Bump this each year and re-run to refresh the poster, OG card, and social graphic together.
 
 The merch product images (`../images/neptune-tee.jpg`, `../images/rico-tote.jpg`) and the
 gallery vignettes were generated from the same illustrated scenes.

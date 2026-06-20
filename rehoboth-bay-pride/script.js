@@ -244,7 +244,7 @@ navBrand.addEventListener('mouseleave', () => {
     navBrand.style.transform = 'scale(1)';
 });
 
-// Countdown timer to the 8th Annual Rehoboth Bay Pride (Sun, Aug 30, 2026, 11 AM)
+// Countdown timer to the 9th Annual Rehoboth Bay Pride (Sun, Aug 30, 2026, 11 AM)
 const eventDate = new Date('August 30, 2026 11:00:00').getTime();
 const eventEnd = new Date('August 30, 2026 16:00:00').getTime();
 const countdownEl = document.getElementById('countdown');
