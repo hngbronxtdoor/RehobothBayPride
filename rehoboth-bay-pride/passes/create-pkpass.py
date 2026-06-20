@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 
 """
-Create Apple Wallet Pass for Rehoboth Bay Pride 2025
+Create Apple Wallet Pass for Rehoboth Bay Pride 2026
 This script creates the .pkpass file without requiring signing
 (for testing purposes - production passes need proper signing)
 """
@@ -53,7 +53,7 @@ def create_pkpass():
     pass_files = list(manifest.keys()) + ['manifest.json']
     
     # Create the .pkpass file (ZIP archive)
-    pkpass_filename = 'rehoboth-pride-2025-unsigned.pkpass'
+    pkpass_filename = 'rehoboth-pride-2026-unsigned.pkpass'
     
     with zipfile.ZipFile(pkpass_filename, 'w', zipfile.ZIP_DEFLATED) as pkpass:
         for filename in pass_files:

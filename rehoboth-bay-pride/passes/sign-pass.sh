@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Sign Apple Wallet Pass
-echo "Signing Rehoboth Bay Pride 2025 Pass..."
+echo "Signing Rehoboth Bay Pride 2026 Pass..."
 
 # Check for required files
 echo "Checking for required files..."
@@ -70,7 +70,7 @@ openssl smime -sign -in manifest.json -out signature \
 
 # Create the signed .pkpass
 echo "Creating signed .pkpass..."
-zip -q rehoboth-pride-2025.pkpass \
+zip -q rehoboth-pride-2026.pkpass \
     pass.json \
     manifest.json \
     signature \
@@ -85,7 +85,7 @@ zip -q rehoboth-pride-2025.pkpass \
 rm -f manifest.json signature temp_private.key
 
 echo ""
-echo "✅ Success! Created signed pass: rehoboth-pride-2025.pkpass"
+echo "✅ Success! Created signed pass: rehoboth-pride-2026.pkpass"
 echo ""
 echo "Transfer to your iPhone via:"
 echo "- AirDrop"

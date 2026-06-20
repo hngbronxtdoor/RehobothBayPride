@@ -1,4 +1,6 @@
-# Rehoboth Bay Pride 2025 Website
+# Rehoboth Bay Pride 2026 Website
+
+Official site for the **9th Annual Rehoboth Bay Pride & Rainbow Raft Up** — Sunday, August 30, 2026, on the sandbar off Massey's Landing in Rehoboth Beach, Delaware (11 AM – 4 PM).
 
 ## Deployment Instructions
 

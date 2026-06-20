@@ -52,7 +52,7 @@ function addToWallet() {
     const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
     
     if (isIOS) {
-        window.location.href = '/passes/rehoboth-pride-2025.pkpass';
+        window.location.href = '/passes/rehoboth-pride-2026.pkpass';
     } else {
         alert('Apple Wallet is only available on iOS devices...');
     }

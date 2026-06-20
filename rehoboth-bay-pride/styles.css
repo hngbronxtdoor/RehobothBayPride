@@ -177,11 +177,65 @@ body {
     z-index: 1;
 }
 
+.hero-eyebrow {
+    display: inline-block;
+    background: var(--accent-color);
+    color: var(--text-dark);
+    font-weight: 700;
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 6px 16px;
+    border-radius: 50px;
+    margin-bottom: 1rem;
+    box-shadow: var(--shadow);
+}
+
 .hero-title {
     font-size: 3.5rem;
     font-weight: 800;
     margin-bottom: 1rem;
     text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+/* Countdown */
+.countdown {
+    display: flex;
+    gap: 1rem;
+    margin: 1.5rem 0 2rem;
+    flex-wrap: wrap;
+}
+
+.countdown .count-unit {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 14px;
+    padding: 0.75rem 1.1rem;
+    text-align: center;
+    min-width: 72px;
+}
+
+.countdown .count-number {
+    display: block;
+    font-size: 2rem;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.countdown .count-label {
+    display: block;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    opacity: 0.85;
+    margin-top: 0.35rem;
+}
+
+.countdown .countdown-live {
+    font-size: 1.4rem;
+    font-weight: 800;
+    align-self: center;
 }
 
 .hero-subtitle {
@@ -356,6 +410,22 @@ body {
 .event {
     padding: 80px 0;
     background: white;
+}
+
+.event-intro {
+    text-align: center;
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--secondary-color);
+    margin: -1.5rem 0 2.5rem;
+}
+
+.event-note {
+    text-align: center;
+    font-size: 1rem;
+    color: #666;
+    margin-top: 2.5rem;
+    font-style: italic;
 }
 
 .event-grid {

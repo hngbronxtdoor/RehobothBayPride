@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Create and sign Apple Wallet Pass for Rehoboth Bay Pride 2025
+# Create and sign Apple Wallet Pass for Rehoboth Bay Pride 2026
 echo "==================================="
 echo "Creating Rehoboth Bay Pride Pass"
 echo "==================================="
@@ -74,10 +74,10 @@ fi
 echo "Creating .pkpass file..."
 
 # Remove old pass if exists
-rm -f rehoboth-pride-2025.pkpass
+rm -f rehoboth-pride-2026.pkpass
 
 # Create the pass
-zip -q rehoboth-pride-2025.pkpass \
+zip -q rehoboth-pride-2026.pkpass \
     pass.json \
     manifest.json \
     signature \
@@ -91,11 +91,11 @@ zip -q rehoboth-pride-2025.pkpass \
 # Clean up
 rm -f manifest.json signature
 
-if [ -f "rehoboth-pride-2025.pkpass" ]; then
+if [ -f "rehoboth-pride-2026.pkpass" ]; then
     echo ""
-    echo "✅ SUCCESS! Created: rehoboth-pride-2025.pkpass"
+    echo "✅ SUCCESS! Created: rehoboth-pride-2026.pkpass"
     echo ""
-    echo "File size: $(ls -lh rehoboth-pride-2025.pkpass | awk '{print $5}')"
+    echo "File size: $(ls -lh rehoboth-pride-2026.pkpass | awk '{print $5}')"
     echo ""
     echo "Next steps:"
     echo "1. Transfer to iPhone via AirDrop, Email, or Messages"

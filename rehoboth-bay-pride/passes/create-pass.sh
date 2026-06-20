@@ -1,9 +1,9 @@
 #!/bin/bash
 
 # Create Apple Wallet Pass (.pkpass file)
-# This script creates a signed pass package for Rehoboth Bay Pride 2025
+# This script creates a signed pass package for Rehoboth Bay Pride 2026
 
-echo "Creating Rehoboth Bay Pride 2025 Apple Wallet Pass..."
+echo "Creating Rehoboth Bay Pride 2026 Apple Wallet Pass..."
 
 # Step 1: Create manifest.json with SHA1 hashes of all files
 echo "Creating manifest.json..."
@@ -66,10 +66,10 @@ fi
 echo "Creating .pkpass file..."
 
 # Remove old pass if exists
-rm -f rehoboth-pride-2025.pkpass
+rm -f rehoboth-pride-2026.pkpass
 
 # Create the pass package
-zip -q rehoboth-pride-2025.pkpass \
+zip -q rehoboth-pride-2026.pkpass \
     pass.json \
     manifest.json \
     signature \
@@ -84,7 +84,7 @@ zip -q rehoboth-pride-2025.pkpass \
 rm -f manifest.json signature
 
 echo ""
-echo "✅ Success! Created: rehoboth-pride-2025.pkpass"
+echo "✅ Success! Created: rehoboth-pride-2026.pkpass"
 echo ""
 echo "Next steps:"
 echo "1. Transfer the .pkpass file to your iPhone (email, AirDrop, etc.)"
@@ -92,6 +92,6 @@ echo "2. Open the file on your iPhone"
 echo "3. Tap 'Add' to add to Apple Wallet"
 echo ""
 echo "The pass will appear in your Apple Wallet with:"
-echo "- Event: Rehoboth Bay Pride 2025"
-echo "- Date: August 24, 2025"
+echo "- Event: Rehoboth Bay Pride 2026"
+echo "- Date: August 30, 2026"
 echo "- Location: Rehoboth Beach, DE"

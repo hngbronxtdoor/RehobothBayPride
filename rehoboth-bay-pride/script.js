@@ -64,7 +64,7 @@ function addToWallet() {
         button.disabled = true;
         
         // Download the .pkpass file
-        window.location.href = '/passes/rehoboth-pride-2025.pkpass';
+        window.location.href = '/passes/rehoboth-pride-2026.pkpass';
         
         // Reset button after delay
         setTimeout(() => {
@@ -244,26 +244,41 @@ navBrand.addEventListener('mouseleave', () => {
     navBrand.style.transform = 'scale(1)';
 });
 
-// Countdown timer (if event hasn't started)
-const eventDate = new Date('August 24, 2025 00:00:00').getTime();
+// Countdown timer to the 9th Annual Rehoboth Bay Pride (Sun, Aug 30, 2026, 11 AM)
+const eventDate = new Date('August 30, 2026 11:00:00').getTime();
+const eventEnd = new Date('August 30, 2026 16:00:00').getTime();
+const countdownEl = document.getElementById('countdown');
+
+function renderCountdownUnit(value, label) {
+    return `<div class="count-unit"><span class="count-number">${value}</span><span class="count-label">${label}</span></div>`;
+}
 
 function updateCountdown() {
+    if (!countdownEl) return;
     const now = new Date().getTime();
     const distance = eventDate - now;
-    
+
     if (distance > 0) {
         const days = Math.floor(distance / (1000 * 60 * 60 * 24));
         const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
         const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
-        
-        // You could display this countdown somewhere on the page
-        console.log(`${days} days, ${hours} hours, ${minutes} minutes until Pride!`);
+        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+        countdownEl.innerHTML =
+            renderCountdownUnit(days, 'Days') +
+            renderCountdownUnit(hours, 'Hours') +
+            renderCountdownUnit(minutes, 'Mins') +
+            renderCountdownUnit(seconds, 'Secs');
+    } else if (now <= eventEnd) {
+        countdownEl.innerHTML = '<span class="countdown-live">🌈 It\'s Pride Day on the Bay! 🛟</span>';
+    } else {
+        countdownEl.innerHTML = '<span class="countdown-live">See you next year! 🌈</span>';
     }
 }
 
-// Update countdown every minute
+// Update countdown every second
 updateCountdown();
-setInterval(updateCountdown, 60000);
+setInterval(updateCountdown, 1000);
 
 // Confetti effect
 function createConfetti() {
