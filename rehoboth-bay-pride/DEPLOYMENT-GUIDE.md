@@ -1,16 +1,24 @@
 # Deployment Guide - Apple Wallet Pass Integration
 
+> **2026 update:** The pass content (`passes/pass.json`) and an `rehoboth-pride-2026-unsigned.pkpass`
+> are already updated for the 8th Annual event (Sunday, August 30, 2026). The unsigned file works on the
+> iOS Simulator but **will not install on real iPhones** — you must produce a signed
+> `rehoboth-pride-2026.pkpass` with your Pass Type ID certificate before going live (see Step 1).
+> The website's "Add to Apple Wallet" button links to `/passes/rehoboth-pride-2026.pkpass`, so deploy the
+> signed file under that name.
+
 ## Prerequisites
-1. Signed .pkpass file (rehoboth-pride-2025.pkpass)
+1. Signed .pkpass file (rehoboth-pride-2026.pkpass)
 2. Website deployed on Netlify
 
 ## Step 1: Prepare the Pass File
 
-After creating your signed pass:
+Export your Pass Type ID certificate + private key from Keychain Access as `Certificates.p12`
+(see `passes/CERTIFICATE-EXPORT-GUIDE.md`), then create your signed pass:
 ```bash
 cd passes
 ./sign-pass.sh
-# This creates: rehoboth-pride-2025.pkpass
+# This creates: rehoboth-pride-2026.pkpass
 ```
 
 ## Step 2: Configure Netlify Headers
@@ -37,7 +45,7 @@ rehoboth-bay-pride/
 ├── images/
 │   └── (all images)
 └── passes/
-    └── rehoboth-pride-2025.pkpass
+    └── rehoboth-pride-2026.pkpass
 ```
 
 ## Step 4: Deploy to Netlify
@@ -80,7 +88,7 @@ Check that:
 
 ### Pass Won't Download
 - Check _headers file is deployed
-- Verify file path is correct: `/passes/rehoboth-pride-2025.pkpass`
+- Verify file path is correct: `/passes/rehoboth-pride-2026.pkpass`
 - Check browser console for errors
 
 ### Pass Won't Open
@@ -100,12 +108,12 @@ Check that:
 
 ### QR Code
 Create QR code linking to:
-`https://yourdomain.com/passes/rehoboth-pride-2025.pkpass`
+`https://yourdomain.com/passes/rehoboth-pride-2026.pkpass`
 
 ### Direct Download Link
 Add a backup download link:
 ```html
-<a href="/passes/rehoboth-pride-2025.pkpass" download>
+<a href="/passes/rehoboth-pride-2026.pkpass" download>
   Download Pass Directly
 </a>
 ```

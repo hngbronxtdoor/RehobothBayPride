@@ -2,8 +2,8 @@
   "passTypeIdentifier": "pass.rehoboth-bay-25",
   "teamIdentifier": "XYRMZSGC7F",
   "organizationName": "Rehoboth Bay Pride",
-  "description": "Rehoboth Bay Pride 2025 Pass",
-  "serialNumber": "RBP2025-001",
+  "description": "Rehoboth Bay Pride 2026 Pass",
+  "serialNumber": "RBP2026-001",
   "foregroundColor": "rgb(255, 255, 255)",
   "backgroundColor": "rgb(118, 40, 202)",
   "labelColor": "rgb(255, 255, 255)",
@@ -15,14 +15,14 @@
       {
         "key": "event",
         "label": "EVENT",
-        "value": "REHOBOTH BAY PRIDE 2025"
+        "value": "REHOBOTH BAY PRIDE 2026"
       }
     ],
     "secondaryFields": [
       {
         "key": "dates",
         "label": "DATE",
-        "value": "August 24, 2025"
+        "value": "August 30, 2026"
       },
       {
         "key": "location",
@@ -41,7 +41,7 @@
       {
         "key": "terms",
         "label": "Terms & Conditions",
-        "value": "This pass grants access to all Rehoboth Bay Pride 2025 events. Pass is non-transferable. Must be 21+ for certain events."
+        "value": "This pass grants access to the 8th Annual Rehoboth Bay Pride & Rainbow Raft Up on Sunday, August 30, 2026. Pass is non-transferable. Must be 21+ for certain events."
       },
       {
         "key": "website",
@@ -57,7 +57,7 @@
     "headerFields": [],
     "barcode": {
       "format": "PKBarcodeFormatQR",
-      "message": "RBP2025-GUEST-001",
+      "message": "RBP2026-GUEST-001",
       "messageEncoding": "iso-8859-1"
     }
   },

@@ -77,9 +77,9 @@ echo ""
 echo "Step 4: Creating .pkpass file..."
 echo "--------------------------------"
 
-rm -f rehoboth-pride-2025.pkpass
+rm -f rehoboth-pride-2026.pkpass
 
-zip -q rehoboth-pride-2025.pkpass \
+zip -q rehoboth-pride-2026.pkpass \
     pass.json manifest.json signature \
     icon.png icon@2x.png \
     logo.png logo@2x.png \
@@ -89,9 +89,9 @@ zip -q rehoboth-pride-2025.pkpass \
 rm -f manifest.json signature private_key.pem
 
 echo ""
-echo "✅ SUCCESS! Created: rehoboth-pride-2025.pkpass"
+echo "✅ SUCCESS! Created: rehoboth-pride-2026.pkpass"
 echo ""
-ls -lh rehoboth-pride-2025.pkpass
+ls -lh rehoboth-pride-2026.pkpass
 echo ""
 echo "The pass is ready to use!"
 echo "- AirDrop it to your iPhone"

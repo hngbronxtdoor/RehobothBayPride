@@ -16,7 +16,7 @@
   <rect width="1200" height="630" fill="url(#bg-gradient)"/>
   <rect x="0" y="290" width="1200" height="50" fill="url(#rainbow-h)" opacity="0.8"/>
   <text x="600" y="150" font-family="Arial, sans-serif" font-size="72" font-weight="bold" text-anchor="middle" fill="white">REHOBOTH BAY</text>
-  <text x="600" y="240" font-family="Arial, sans-serif" font-size="96" font-weight="bold" text-anchor="middle" fill="#FFD700">PRIDE 2025</text>
-  <text x="600" y="450" font-family="Arial, sans-serif" font-size="36" text-anchor="middle" fill="white">August 24, 2025 • Rehoboth Beach, DE</text>
+  <text x="600" y="240" font-family="Arial, sans-serif" font-size="96" font-weight="bold" text-anchor="middle" fill="#FFD700">PRIDE 2026</text>
+  <text x="600" y="450" font-family="Arial, sans-serif" font-size="36" text-anchor="middle" fill="white">Sunday, August 30, 2026 • Rehoboth Beach, DE</text>
   <text x="600" y="520" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="white" opacity="0.9">Celebrating Love, Diversity & Community</text>
 </svg>
